@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+work/
+out/
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.vtt
+segments.json
+.DS_Store
