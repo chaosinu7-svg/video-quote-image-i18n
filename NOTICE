@@ -1,0 +1,26 @@
+本项目是 chengyi-ai/native-subtitle-quote-image 的派生作品。
+
+上游项目：
+  https://github.com/chengyi-ai/native-subtitle-quote-image
+  MIT License, Copyright (c) 2026 程意
+
+派生自上游的部分：
+  - 两段式精确取帧（先快速跳转到前 3 秒再精确解码，避免长 GOP 视频错帧）
+  - 3:4 主画面 + 字幕条的拼版布局与总览图生成
+  - 命令行结构与 manifest 的基本形态
+
+本项目新增的部分：
+  - VTT / SRT 字幕解析，以及针对 YouTube 滚动字幕的按词去重叠
+  - 通过 yt-dlp 获取视频与源语言字幕轨
+  - 译文文字绘制：渐变压暗、描边、字号自适应、中文逐字断行
+  - 单帧试排（probe）子命令
+
+上游明确不做翻译或重绘字幕（"不重新绘制、翻译或覆盖文字"），本项目正是为它不覆盖的
+场景而写：字幕为外挂轨、或需要更换语言。两者互补，不是替代。
+
+---
+
+This project is a derivative work of chengyi-ai/native-subtitle-quote-image
+(MIT License, Copyright (c) 2026 程意). Frame-grabbing and 3:4 collage layout
+logic originate from that project. Subtitle parsing, subtitle acquisition,
+translation workflow and text rendering are added by this project.

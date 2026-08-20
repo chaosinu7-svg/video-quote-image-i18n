@@ -152,4 +152,4 @@ python3 .../quote_frame.py render work/source.webm \
 
 取帧与 3:4 拼版逻辑派生自 [chengyi-ai/native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image)（MIT，Copyright (c) 2026 程意）。感谢原作者把这套视觉样式做出来并开源。
 
-本项目同样以 MIT 发布，详见 [LICENSE](LICENSE)（保留上游版权声明）。
+本项目同样以 MIT 发布，详见 [LICENSE](LICENSE)（保留上游版权声明）；派生范围的逐项说明见 [NOTICE](NOTICE)。

@@ -3,11 +3,6 @@ MIT License
 Copyright (c) 2026 程意
 Copyright (c) 2026 崔永哲
 
-This project is a derivative work of chengyi-ai/native-subtitle-quote-image
-(MIT License, Copyright (c) 2026 程意). The frame-grabbing and 3:4 collage
-layout logic originate from that project; the subtitle parsing, translation
-workflow and text-rendering pipeline are added by this project.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
